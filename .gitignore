@@ -1,0 +1,8 @@
+.venv/
+.DS_Store
+__pycache__/
+uv.lock
+main.py
+.python-version
+notes/
+.ipynb_checkpoints/
